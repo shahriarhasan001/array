@@ -22,6 +22,3 @@ while j < len(num2):
     j += 1
     k += 1
 
-
-print(f_lst)
-
